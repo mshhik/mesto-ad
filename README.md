@@ -1,5 +1,12 @@
-Стартовый набор для выполнения проектной работы Место
+# Mesto
 
-Для запуска приложения необходимо использовать live-server
-![изображение live-server](image.png)
-Live-server является расширением VSCode
+## Запуск
+
+Нужен Node.js 20.19 или новее (подойдёт и 22.12+).
+
+```bash
+npm install
+npm run dev
+npm run build
+npm run preview
+```
